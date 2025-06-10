@@ -1,4 +1,4 @@
-import { Calculator, Phone } from "lucide-react";
+import { Calculator } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function HeroSection() {
@@ -11,11 +11,11 @@ export default function HeroSection() {
 
   return (
     <section id="inicio" className="relative min-h-screen flex items-center">
-      {/* Background Image with Overlay */}
+      {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `linear-gradient(rgba(3, 78, 162, 0.7), rgba(3, 78, 162, 0.7)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')`
+          backgroundImage: `url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')`
         }}
       />
       
@@ -34,14 +34,6 @@ export default function HeroSection() {
             >
               <Calculator className="mr-2" size={20} />
               Solicitar Cotización
-            </Button>
-            <Button 
-              onClick={scrollToContact}
-              variant="outline"
-              className="border-2 border-white text-white hover:bg-white hover:text-tecnigrano-blue px-8 py-4 text-lg font-semibold h-auto"
-            >
-              <Phone className="mr-2" size={20} />
-              Contactar Ahora
             </Button>
           </div>
         </div>
