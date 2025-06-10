@@ -5,33 +5,29 @@ const services = [
     icon: Filter,
     title: "Criba de Granos",
     description: "Clasificación y separación precisa de granos usando tecnología avanzada para garantizar la máxima calidad y pureza.",
-    bgColor: "bg-tecnigrano-blue bg-opacity-10",
-    iconColor: "text-tecnigrano-blue",
-    secondaryIcon: Zap
+    bgColor: "bg-tecnigrano-blue",
+    iconColor: "text-white"
   },
   {
     icon: Sparkles,
     title: "Limpieza",
     description: "Procesos especializados de limpieza que eliminan impurezas y materiales extraños, asegurando granos de primera calidad.",
-    bgColor: "bg-tecnigrano-red bg-opacity-10",
-    iconColor: "text-tecnigrano-red",
-    secondaryIcon: Droplets
+    bgColor: "bg-tecnigrano-red",
+    iconColor: "text-white"
   },
   {
     icon: Warehouse,
     title: "Almacenaje",
     description: "Instalaciones modernas con control de temperatura y humedad para preservar las propiedades de los granos.",
-    bgColor: "bg-tecnigrano-yellow bg-opacity-20",
-    iconColor: "text-tecnigrano-blue",
-    secondaryIcon: Package
+    bgColor: "bg-tecnigrano-yellow",
+    iconColor: "text-white"
   },
   {
     icon: Globe,
     title: "Exportación",
     description: "Comercialización internacional con experiencia en más de 14 países, cumpliendo estándares internacionales.",
-    bgColor: "bg-tecnigrano-blue bg-opacity-10",
-    iconColor: "text-tecnigrano-blue",
-    secondaryIcon: Ship
+    bgColor: "bg-tecnigrano-blue",
+    iconColor: "text-white"
   }
 ];
 
