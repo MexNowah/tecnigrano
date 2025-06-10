@@ -73,9 +73,8 @@ export default function ServicesSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {services.map((service, index) => (
             <div key={index} className="bg-white rounded-xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">
-              <div className={`${service.bgColor} w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 relative`}>
-                <service.icon className={`${service.iconColor}`} size={24} />
-                <service.secondaryIcon className={`${service.iconColor} absolute -bottom-1 -right-1 bg-white rounded-full p-1`} size={16} />
+              <div className={`${service.bgColor} w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6`}>
+                <service.icon className={`${service.iconColor}`} size={32} />
               </div>
               <h3 className="text-xl font-semibold text-gray-800 mb-4">{service.title}</h3>
               <p className="text-gray-600 leading-relaxed">
