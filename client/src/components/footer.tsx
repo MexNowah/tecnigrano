@@ -1,0 +1,98 @@
+import { Facebook, Linkedin, MessageCircle, MapPin, Phone, Mail } from "lucide-react";
+
+const services = ["Criba de Granos", "Limpieza", "Almacenaje", "Exportación"];
+const grains = ["Maíz", "Sorgo", "Garbanzo", "Trigo"];
+
+export default function Footer() {
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
+
+  return (
+    <footer className="bg-tecnigrano-blue text-white py-12">
+      <div className="container mx-auto px-4">
+        <div className="grid md:grid-cols-4 gap-8">
+          <div>
+            <h3 className="text-2xl font-bold mb-4">TECNIGRANO</h3>
+            <p className="text-blue-200 mb-4">
+              Especialistas en granos con más de 20 años de experiencia en Sinaloa, México.
+            </p>
+            <div className="flex space-x-4">
+              <a href="#" className="text-blue-200 hover:text-white transition-colors">
+                <Facebook size={24} />
+              </a>
+              <a href="#" className="text-blue-200 hover:text-white transition-colors">
+                <Linkedin size={24} />
+              </a>
+              <a href="#" className="text-blue-200 hover:text-white transition-colors">
+                <MessageCircle size={24} />
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4">Servicios</h4>
+            <ul className="space-y-2 text-blue-200">
+              {services.map((service, index) => (
+                <li key={index}>
+                  <button 
+                    onClick={() => scrollToSection("servicios")}
+                    className="hover:text-white transition-colors text-left"
+                  >
+                    {service}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4">Granos</h4>
+            <ul className="space-y-2 text-blue-200">
+              {grains.map((grain, index) => (
+                <li key={index}>{grain}</li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-semibold mb-4">Contacto</h4>
+            <ul className="space-y-2 text-blue-200">
+              <li className="flex items-center">
+                <MapPin className="mr-2" size={16} />
+                Culiacán, Sinaloa
+              </li>
+              <li className="flex items-center">
+                <Phone className="mr-2" size={16} />
+                +52 (667) 123-4567
+              </li>
+              <li className="flex items-center">
+                <Mail className="mr-2" size={16} />
+                info@tecnigrano.com.mx
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="border-t border-blue-800 mt-8 pt-8">
+          <div className="flex flex-col md:flex-row justify-between items-center">
+            <p className="text-blue-200 text-sm">
+              © 2024 Tecnigrano. Todos los derechos reservados.
+            </p>
+            <div className="flex space-x-6 mt-4 md:mt-0">
+              <button className="text-blue-200 hover:text-white text-sm transition-colors">
+                Aviso de Privacidad
+              </button>
+              <button className="text-blue-200 hover:text-white text-sm transition-colors">
+                Términos y Condiciones
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

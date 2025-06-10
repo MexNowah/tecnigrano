@@ -1,0 +1,278 @@
+import { MapPin, Phone, Mail, Clock, Send } from "lucide-react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { insertContactSchema, type InsertContact } from "@shared/schema";
+import { apiRequest } from "@/lib/queryClient";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Checkbox } from "@/components/ui/checkbox";
+import { useToast } from "@/hooks/use-toast";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+
+const contactInfo = [
+  {
+    icon: MapPin,
+    title: "Dirección",
+    details: ["Av. Principal #123, Culiacán, Sinaloa, México, C.P. 80000"],
+    bgColor: "bg-tecnigrano-blue"
+  },
+  {
+    icon: Phone,
+    title: "Teléfonos",
+    details: ["+52 (667) 123-4567", "+52 (667) 890-1234"],
+    bgColor: "bg-tecnigrano-red"
+  },
+  {
+    icon: Mail,
+    title: "Email",
+    details: ["ventas@tecnigrano.com.mx", "info@tecnigrano.com.mx"],
+    bgColor: "bg-tecnigrano-yellow text-tecnigrano-blue"
+  },
+  {
+    icon: Clock,
+    title: "Horarios",
+    details: ["Lunes a Viernes: 8:00 AM - 6:00 PM", "Sábados: 8:00 AM - 2:00 PM"],
+    bgColor: "bg-tecnigrano-blue"
+  }
+];
+
+export default function ContactSection() {
+  const { toast } = useToast();
+  const queryClient = useQueryClient();
+
+  const form = useForm<InsertContact & { privacidad: boolean }>({
+    resolver: zodResolver(insertContactSchema.extend({
+      privacidad: insertContactSchema.shape.nombre.refine((val) => val === true, {
+        message: "Debe aceptar el aviso de privacidad"
+      })
+    })),
+    defaultValues: {
+      nombre: "",
+      empresa: "",
+      email: "",
+      telefono: "",
+      tipoGrano: "",
+      mensaje: "",
+      privacidad: false
+    }
+  });
+
+  const contactMutation = useMutation({
+    mutationFn: async (data: InsertContact) => {
+      return apiRequest("POST", "/api/contact", data);
+    },
+    onSuccess: () => {
+      toast({
+        title: "¡Mensaje Enviado!",
+        description: "Gracias por su mensaje. Nos pondremos en contacto con usted pronto.",
+      });
+      form.reset();
+      queryClient.invalidateQueries({ queryKey: ["/api/contacts"] });
+    },
+    onError: (error: Error) => {
+      toast({
+        title: "Error",
+        description: error.message || "Error al enviar el mensaje. Por favor intente nuevamente.",
+        variant: "destructive"
+      });
+    }
+  });
+
+  const onSubmit = (data: InsertContact & { privacidad: boolean }) => {
+    const { privacidad, ...contactData } = data;
+    contactMutation.mutate(contactData);
+  };
+
+  return (
+    <section id="contacto" className="py-20 bg-gray-50">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl font-bold text-gray-800 mb-4">Contáctanos</h2>
+          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            Estamos listos para atender sus necesidades. Solicite una cotización o consulte sobre nuestros servicios.
+          </p>
+          <div className="w-20 h-1 bg-tecnigrano-yellow mx-auto mt-6"></div>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-12">
+          {/* Contact Information */}
+          <div>
+            <h3 className="text-2xl font-semibold text-tecnigrano-blue mb-8">Información de Contacto</h3>
+            
+            <div className="space-y-6">
+              {contactInfo.map((info, index) => (
+                <div key={index} className="flex items-start">
+                  <div className={`${info.bgColor} text-white w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0`}>
+                    <info.icon size={20} />
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-1">{info.title}</h4>
+                    {info.details.map((detail, i) => (
+                      <p key={i} className="text-gray-600">{detail}</p>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Map Placeholder */}
+            <div className="mt-8">
+              <div className="bg-gray-300 rounded-lg h-64 flex items-center justify-center">
+                <div className="text-center text-gray-600">
+                  <MapPin className="mx-auto mb-2" size={48} />
+                  <p>Mapa de Google Maps</p>
+                  <p className="text-sm">Culiacán, Sinaloa, México</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Contact Form */}
+          <div>
+            <div className="bg-white rounded-xl shadow-lg p-8">
+              <h3 className="text-2xl font-semibold text-tecnigrano-blue mb-6">Solicitar Cotización</h3>
+              
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                  <div className="grid md:grid-cols-2 gap-4">
+                    <FormField
+                      control={form.control}
+                      name="nombre"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Nombre *</FormLabel>
+                          <FormControl>
+                            <Input {...field} className="focus:border-tecnigrano-blue" />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                    <FormField
+                      control={form.control}
+                      name="empresa"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Empresa</FormLabel>
+                          <FormControl>
+                            <Input {...field} className="focus:border-tecnigrano-blue" />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  </div>
+
+                  <div className="grid md:grid-cols-2 gap-4">
+                    <FormField
+                      control={form.control}
+                      name="email"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Email *</FormLabel>
+                          <FormControl>
+                            <Input type="email" {...field} className="focus:border-tecnigrano-blue" />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                    <FormField
+                      control={form.control}
+                      name="telefono"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Teléfono</FormLabel>
+                          <FormControl>
+                            <Input type="tel" {...field} className="focus:border-tecnigrano-blue" />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  </div>
+
+                  <FormField
+                    control={form.control}
+                    name="tipoGrano"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Tipo de Grano</FormLabel>
+                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                          <FormControl>
+                            <SelectTrigger className="focus:border-tecnigrano-blue">
+                              <SelectValue placeholder="Seleccionar..." />
+                            </SelectTrigger>
+                          </FormControl>
+                          <SelectContent>
+                            <SelectItem value="maiz">Maíz</SelectItem>
+                            <SelectItem value="sorgo">Sorgo</SelectItem>
+                            <SelectItem value="garbanzo">Garbanzo</SelectItem>
+                            <SelectItem value="trigo">Trigo</SelectItem>
+                            <SelectItem value="otro">Otro</SelectItem>
+                          </SelectContent>
+                        </Select>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={form.control}
+                    name="mensaje"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Mensaje *</FormLabel>
+                        <FormControl>
+                          <Textarea 
+                            {...field} 
+                            rows={4}
+                            placeholder="Describa sus necesidades, cantidad requerida, destino, etc."
+                            className="focus:border-tecnigrano-blue resize-none"
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={form.control}
+                    name="privacidad"
+                    render={({ field }) => (
+                      <FormItem className="flex flex-row items-start space-x-3 space-y-0">
+                        <FormControl>
+                          <Checkbox
+                            checked={field.value}
+                            onCheckedChange={field.onChange}
+                          />
+                        </FormControl>
+                        <div className="space-y-1 leading-none">
+                          <FormLabel className="text-sm text-gray-600">
+                            Acepto el <span className="text-tecnigrano-blue hover:underline cursor-pointer">Aviso de Privacidad</span> *
+                          </FormLabel>
+                        </div>
+                      </FormItem>
+                    )}
+                  />
+
+                  <Button 
+                    type="submit" 
+                    disabled={contactMutation.isPending}
+                    className="w-full bg-tecnigrano-red hover:bg-red-700 text-white px-8 py-4 text-lg font-semibold shadow-lg h-auto"
+                  >
+                    <Send className="mr-2" size={20} />
+                    {contactMutation.isPending ? "Enviando..." : "Enviar Solicitud"}
+                  </Button>
+                </form>
+              </Form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
