@@ -7,6 +7,7 @@ import ClientsSection from "@/components/clients-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 import CookieNotice from "@/components/cookie-notice";
+import WhatsAppButton from "@/components/whatsapp-button";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
       <ContactSection />
       <Footer />
       <CookieNotice />
+      <WhatsAppButton />
     </div>
   );
 }
