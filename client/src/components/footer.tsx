@@ -64,7 +64,7 @@ export default function Footer() {
             <ul className="space-y-2 text-blue-200">
               <li className="flex items-center">
                 <MapPin className="mr-2" size={16} />
-                Ahome, Sinaloa
+                Internacional 1618, Ahome, Sinaloa
               </li>
               <li className="flex items-center">
                 <Phone className="mr-2" size={16} />
