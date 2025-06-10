@@ -215,11 +215,10 @@ export default function ContactSection() {
                             </SelectTrigger>
                           </FormControl>
                           <SelectContent>
-                            <SelectItem value="maiz">Maíz</SelectItem>
-                            <SelectItem value="sorgo">Sorgo</SelectItem>
                             <SelectItem value="garbanzo">Garbanzo</SelectItem>
-                            <SelectItem value="trigo">Trigo</SelectItem>
-                            <SelectItem value="frijol">Frijol</SelectItem>
+                            <SelectItem value="frijol-higuera">Frijol Higuera</SelectItem>
+                            <SelectItem value="frijol-reyna">Frijol Reyna</SelectItem>
+                            <SelectItem value="frijol-pinto">Frijol Pinto</SelectItem>
                             <SelectItem value="otro">Otro</SelectItem>
                           </SelectContent>
                         </Select>

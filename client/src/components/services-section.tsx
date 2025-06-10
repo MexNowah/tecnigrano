@@ -33,29 +33,24 @@ const services = [
 
 const grainTypes = [
   {
-    name: "Maíz",
-    image: "https://images.unsplash.com/photo-1551754655-cd27e38d2076?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
-    alt: "Maíz dorado"
-  },
-  {
-    name: "Sorgo",
-    image: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
-    alt: "Sorgo"
-  },
-  {
     name: "Garbanzo",
     image: "https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
     alt: "Garbanzo"
   },
   {
-    name: "Trigo",
-    image: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
-    alt: "Trigo"
+    name: "Frijol Higuera",
+    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
+    alt: "Frijol Higuera"
   },
   {
-    name: "Frijol",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
-    alt: "Frijol"
+    name: "Frijol Reyna",
+    image: "https://images.unsplash.com/photo-1583149577728-1fcae3e3e40b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
+    alt: "Frijol Reyna"
+  },
+  {
+    name: "Frijol Pinto",
+    image: "https://images.unsplash.com/photo-1592215116647-51a2f80fc81a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
+    alt: "Frijol Pinto"
   }
 ];
 
@@ -88,7 +83,7 @@ export default function ServicesSection() {
         {/* Grain Types Section */}
         <div className="mt-16">
           <h3 className="text-2xl font-semibold text-center text-gray-800 mb-8">Tipos de Granos que Manejamos</h3>
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {grainTypes.map((grain, index) => (
               <div key={index} className="text-center">
                 <img 
