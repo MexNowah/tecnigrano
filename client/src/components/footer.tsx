@@ -64,15 +64,32 @@ export default function Footer() {
             <ul className="space-y-2 text-blue-200">
               <li className="flex items-center">
                 <MapPin className="mr-2" size={16} />
-                Internacional 1618, Ahome, Sinaloa
+                <a 
+                  href="https://www.google.com/maps/place/Internacional+1618,+81384+Ahome,+Sin.,+México"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Internacional 1618, Ahome, Sinaloa
+                </a>
               </li>
               <li className="flex items-center">
                 <Phone className="mr-2" size={16} />
-                +52 (667) 123-4567
+                <a 
+                  href="tel:+526681110024"
+                  className="hover:text-white transition-colors"
+                >
+                  +52 668 111 0024
+                </a>
               </li>
               <li className="flex items-center">
                 <Mail className="mr-2" size={16} />
-                info@tecnigrano.com.mx
+                <a 
+                  href="mailto:info@tecnigrano.com.mx"
+                  className="hover:text-white transition-colors"
+                >
+                  info@tecnigrano.com.mx
+                </a>
               </li>
             </ul>
           </div>
