@@ -11,6 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Checkbox } from "@/components/ui/checkbox";
 import { useToast } from "@/hooks/use-toast";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { Link } from "wouter";
 
 const contactInfo = [
   {
@@ -259,7 +260,7 @@ export default function ContactSection() {
                         </FormControl>
                         <div className="space-y-1 leading-none">
                           <FormLabel className="text-sm text-gray-600">
-                            Acepto el <span className="text-tecnigrano-blue hover:underline cursor-pointer">Aviso de Privacidad</span> *
+                            Acepto el <Link href="/aviso-privacidad" className="text-tecnigrano-blue hover:underline cursor-pointer">Aviso de Privacidad</Link> *
                           </FormLabel>
                         </div>
                       </FormItem>

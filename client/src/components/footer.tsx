@@ -1,4 +1,5 @@
 import { Facebook, Linkedin, MessageCircle, MapPin, Phone, Mail } from "lucide-react";
+import { Link } from "wouter";
 
 const services = ["Criba de Granos", "Limpieza", "Almacenaje", "Exportación"];
 const grains = ["Maíz", "Sorgo", "Garbanzo", "Trigo"];
@@ -83,12 +84,12 @@ export default function Footer() {
               © 2024 Tecnigrano. Todos los derechos reservados.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <button className="text-blue-200 hover:text-white text-sm transition-colors">
+              <Link href="/aviso-privacidad" className="text-blue-200 hover:text-white text-sm transition-colors">
                 Aviso de Privacidad
-              </button>
-              <button className="text-blue-200 hover:text-white text-sm transition-colors">
+              </Link>
+              <Link href="/terminos-condiciones" className="text-blue-200 hover:text-white text-sm transition-colors">
                 Términos y Condiciones
-              </button>
+              </Link>
             </div>
           </div>
         </div>
