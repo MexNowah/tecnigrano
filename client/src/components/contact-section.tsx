@@ -16,7 +16,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Dirección",
-    details: ["Av. Principal #123, Culiacán, Sinaloa, México, C.P. 80000"],
+    details: ["Internacional 1618, 81384 Ahome, Sinaloa, México"],
     bgColor: "bg-tecnigrano-blue"
   },
   {
@@ -118,14 +118,20 @@ export default function ContactSection() {
               ))}
             </div>
 
-            {/* Map Placeholder */}
+            {/* Google Maps Embed */}
             <div className="mt-8">
-              <div className="bg-gray-300 rounded-lg h-64 flex items-center justify-center">
-                <div className="text-center text-gray-600">
-                  <MapPin className="mx-auto mb-2" size={48} />
-                  <p>Mapa de Google Maps</p>
-                  <p className="text-sm">Culiacán, Sinaloa, México</p>
-                </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3634.2857142857!2d-108.9847222!3d25.8666667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86bb1234567890ab%3A0x1234567890abcdef!2sInternacional%201618%2C%2081384%20Ahome%2C%20Sin.%2C%20Mexico!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx"
+                  width="100%"
+                  height="300"
+                  style={{ border: 0 }}
+                  allowFullScreen={true}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Ubicación de Tecnigrano"
+                  className="w-full h-64"
+                ></iframe>
               </div>
             </div>
           </div>
