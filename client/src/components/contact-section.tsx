@@ -218,6 +218,7 @@ export default function ContactSection() {
                             <SelectItem value="sorgo">Sorgo</SelectItem>
                             <SelectItem value="garbanzo">Garbanzo</SelectItem>
                             <SelectItem value="trigo">Trigo</SelectItem>
+                            <SelectItem value="frijol">Frijol</SelectItem>
                             <SelectItem value="otro">Otro</SelectItem>
                           </SelectContent>
                         </Select>

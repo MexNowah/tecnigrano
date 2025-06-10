@@ -25,7 +25,7 @@ export default function HeroSection() {
             Especialistas en <span className="text-tecnigrano-yellow">Granos</span> con +20 Años de Experiencia
           </h1>
           <p className="text-xl md:text-2xl mb-8 opacity-90">
-            Limpieza, criba, almacenaje y exportación de maíz, sorgo, garbanzo y trigo desde Sinaloa hacia más de 14 países del mundo.
+            Limpieza, criba, almacenaje y exportación de maíz, sorgo, garbanzo, trigo y frijol desde Sinaloa hacia más de 14 países del mundo.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Button 
