@@ -1,4 +1,4 @@
-import { Filter, Sparkles, Warehouse, Globe } from "lucide-react";
+import { Filter, Sparkles, Warehouse, Globe, Zap, Droplets, Package, Ship } from "lucide-react";
 
 const services = [
   {
@@ -6,28 +6,32 @@ const services = [
     title: "Criba de Granos",
     description: "Clasificación y separación precisa de granos usando tecnología avanzada para garantizar la máxima calidad y pureza.",
     bgColor: "bg-tecnigrano-blue bg-opacity-10",
-    iconColor: "text-tecnigrano-blue"
+    iconColor: "text-tecnigrano-blue",
+    secondaryIcon: Zap
   },
   {
     icon: Sparkles,
     title: "Limpieza",
     description: "Procesos especializados de limpieza que eliminan impurezas y materiales extraños, asegurando granos de primera calidad.",
     bgColor: "bg-tecnigrano-red bg-opacity-10",
-    iconColor: "text-tecnigrano-red"
+    iconColor: "text-tecnigrano-red",
+    secondaryIcon: Droplets
   },
   {
     icon: Warehouse,
     title: "Almacenaje",
     description: "Instalaciones modernas con control de temperatura y humedad para preservar las propiedades de los granos.",
     bgColor: "bg-tecnigrano-yellow bg-opacity-20",
-    iconColor: "text-tecnigrano-blue"
+    iconColor: "text-tecnigrano-blue",
+    secondaryIcon: Package
   },
   {
     icon: Globe,
     title: "Exportación",
     description: "Comercialización internacional con experiencia en más de 14 países, cumpliendo estándares internacionales.",
     bgColor: "bg-tecnigrano-blue bg-opacity-10",
-    iconColor: "text-tecnigrano-blue"
+    iconColor: "text-tecnigrano-blue",
+    secondaryIcon: Ship
   }
 ];
 
@@ -69,8 +73,9 @@ export default function ServicesSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {services.map((service, index) => (
             <div key={index} className="bg-white rounded-xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">
-              <div className={`${service.bgColor} w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6`}>
-                <service.icon className={`text-2xl ${service.iconColor}`} size={32} />
+              <div className={`${service.bgColor} w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 relative`}>
+                <service.icon className={`${service.iconColor}`} size={24} />
+                <service.secondaryIcon className={`${service.iconColor} absolute -bottom-1 -right-1 bg-white rounded-full p-1`} size={16} />
               </div>
               <h3 className="text-xl font-semibold text-gray-800 mb-4">{service.title}</h3>
               <p className="text-gray-600 leading-relaxed">

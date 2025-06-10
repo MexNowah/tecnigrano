@@ -122,7 +122,7 @@ export default function ContactSection() {
             <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3634.2857142857!2d-108.9847222!3d25.8666667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86bb1234567890ab%3A0x1234567890abcdef!2sInternacional%201618%2C%2081384%20Ahome%2C%20Sin.%2C%20Mexico!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.123456789!2d-108.9847222!3d25.8666667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sInternacional%201618%2C%2081384%20Ahome%2C%20Sinaloa%2C%20Mexico!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx&markers=color:red%7C25.8666667,-108.9847222"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
