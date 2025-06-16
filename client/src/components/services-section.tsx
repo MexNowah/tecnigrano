@@ -34,22 +34,22 @@ const services = [
 const grainTypes = [
   {
     name: "Garbanzo",
-    image: "https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
+    image: "/images/products/garbanzo.jpg",
     alt: "Garbanzo"
   },
   {
     name: "Frijol Higuera",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
+    image: "/images/products/frijol_higera.jpg",
     alt: "Frijol Higuera"
   },
   {
     name: "Frijol Reyna",
-    image: "https://images.unsplash.com/photo-1583149577728-1fcae3e3e40b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
+    image: "/images/products/frijo_reyna.jpg",
     alt: "Frijol Reyna"
   },
   {
     name: "Frijol Pinto",
-    image: "https://images.unsplash.com/photo-1592215116647-51a2f80fc81a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200",
+    image: "/images/products/frijol_pinto.jpg",
     alt: "Frijol Pinto"
   }
 ];
