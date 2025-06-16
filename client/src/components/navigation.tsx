@@ -35,8 +35,12 @@ export default function Navigation() {
     <nav className={`bg-white shadow-lg sticky top-0 z-40 transition-all duration-300 ${isScrolled ? "shadow-xl" : ""}`}>
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center py-4">
-          <div className="text-2xl font-bold text-tecnigrano-blue">
-            TECNIGRANO
+          <div className="flex items-center">
+            <img 
+              src="/images/logo-v.png" 
+              alt="Tecnigrano Logo" 
+              className="h-12 w-auto"
+            />
           </div>
           
           {/* Desktop Menu */}
