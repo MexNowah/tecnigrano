@@ -6,8 +6,10 @@ const exportCountries = [
 ];
 
 const stats = [
-  { value: "500K+", label: "Toneladas Anuales" },
-  { value: "98%", label: "Satisfacción Cliente" }
+  { value: "20K", label: "Criba Total" },
+  { value: "15K", label: "Comercialización" },
+  { value: "12K", label: "Almacenamiento Los Mochis" },
+  { value: "6K", label: "Almacenamiento Guamúchil" }
 ];
 
 export default function ExportSection() {
@@ -37,11 +39,11 @@ export default function ExportSection() {
               Nuestra red de exportación abarca múltiples continentes, permitiéndonos llevar la calidad de los granos mexicanos a mercados internacionales exigentes.
             </p>
 
-            <div className="grid grid-cols-2 gap-6 mb-8">
+            <div className="grid grid-cols-2 gap-4 mb-8">
               {stats.map((stat, index) => (
-                <div key={index} className="bg-white p-6 rounded-lg shadow-md text-center">
-                  <div className="text-3xl font-bold text-tecnigrano-red mb-2">{stat.value}</div>
-                  <div className="text-gray-600">{stat.label}</div>
+                <div key={index} className="bg-white p-4 rounded-lg shadow-md text-center">
+                  <div className="text-2xl font-bold text-tecnigrano-red mb-1">{stat.value}</div>
+                  <div className="text-gray-600 text-sm">{stat.label}</div>
                 </div>
               ))}
             </div>
