@@ -16,8 +16,11 @@ import { Link } from "wouter";
 const contactInfo = [
   {
     icon: MapPin,
-    title: "Dirección",
-    details: ["Internacional 1618, 81384 Ahome, Sinaloa, México"],
+    title: "Plantas",
+    details: [
+      "Los Mochis - Internacional 1618, 81384 Ahome, Sinaloa", 
+      "Guamúchil - Sinaloa, México"
+    ],
     bgColor: "bg-tecnigrano-blue"
   },
   {
@@ -123,16 +126,44 @@ export default function ContactSection() {
             <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.123456789!2d-108.9847222!3d25.8666667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sInternacional%201618%2C%2081384%20Ahome%2C%20Sinaloa%2C%20Mexico!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx&markers=color:red%7C25.8666667,-108.9847222"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d463515.65432!2d-108.502!3d25.622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDQ3JzQwLjciTiAxMDjCsDA2JzEyLjIiVw!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Ubicación de Tecnigrano"
+                  title="Plantas de Tecnigrano - Los Mochis y Guamúchil"
                   className="w-full h-64"
                 ></iframe>
+              </div>
+              <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="bg-white p-4 rounded-lg shadow-sm border">
+                  <h4 className="font-semibold text-tecnigrano-blue mb-2">🏭 Planta Los Mochis</h4>
+                  <p className="text-sm text-gray-600 mb-2">Internacional 1618, 81384 Ahome, Sinaloa</p>
+                  <p className="text-xs text-gray-500 mb-2">25.79624592471756, -108.90043291049973</p>
+                  <a 
+                    href="https://www.google.com/maps/search/?api=1&query=25.79624592471756,-108.90043291049973"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-tecnigrano-blue hover:underline text-sm"
+                  >
+                    Ver en Google Maps
+                  </a>
+                </div>
+                <div className="bg-white p-4 rounded-lg shadow-sm border">
+                  <h4 className="font-semibold text-tecnigrano-blue mb-2">🏭 Planta Guamúchil</h4>
+                  <p className="text-sm text-gray-600 mb-2">Guamúchil, Sinaloa</p>
+                  <p className="text-xs text-gray-500 mb-2">25.447978513391618, -108.10339780146391</p>
+                  <a 
+                    href="https://www.google.com/maps/search/?api=1&query=25.447978513391618,-108.10339780146391"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-tecnigrano-blue hover:underline text-sm"
+                  >
+                    Ver en Google Maps
+                  </a>
+                </div>
               </div>
             </div>
           </div>
