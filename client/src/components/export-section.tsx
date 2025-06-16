@@ -6,10 +6,10 @@ const exportCountries = [
 ];
 
 const stats = [
-  { value: "20K", label: "Criba Total" },
-  { value: "15K", label: "Comercialización" },
-  { value: "12K", label: "Almacenamiento Los Mochis" },
-  { value: "6K", label: "Almacenamiento Guamúchil" }
+  { value: "20,000 TON", label: "Criba Total" },
+  { value: "15,000 TON", label: "Comercialización" },
+  { value: "12,000 TON", label: "Almacenamiento Los Mochis" },
+  { value: "6,000 TON", label: "Almacenamiento Guamúchil" }
 ];
 
 export default function ExportSection() {
@@ -42,7 +42,7 @@ export default function ExportSection() {
             <div className="grid grid-cols-2 gap-4 mb-8">
               {stats.map((stat, index) => (
                 <div key={index} className="bg-white p-4 rounded-lg shadow-md text-center">
-                  <div className="text-2xl font-bold text-tecnigrano-red mb-1">{stat.value}</div>
+                  <div className="text-lg font-bold text-tecnigrano-red mb-1">{stat.value}</div>
                   <div className="text-gray-600 text-sm">{stat.label}</div>
                 </div>
               ))}
