@@ -94,37 +94,42 @@ export default function ContactSection() {
   return (
     <section id="contacto" className="py-20 bg-gray-50">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-gray-800 mb-4">Contáctanos</h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Estamos listos para atender sus necesidades. Solicite una cotización o consulte sobre nuestros servicios.
-          </p>
-          <div className="w-20 h-1 bg-tecnigrano-yellow mx-auto mt-6"></div>
-        </div>
+        <ScrollAnimation animationType="fade-up">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-800 mb-4">Contáctanos</h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Estamos listos para atender sus necesidades. Solicite una cotización o consulte sobre nuestros servicios.
+            </p>
+            <div className="w-20 h-1 bg-tecnigrano-yellow mx-auto mt-6"></div>
+          </div>
+        </ScrollAnimation>
 
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Contact Information */}
-          <div>
-            <h3 className="text-2xl font-semibold text-tecnigrano-blue mb-8">Información de Contacto</h3>
-            
-            <div className="space-y-6">
-              {contactInfo.map((info, index) => (
-                <div key={index} className="flex items-start">
-                  <div className={`${info.bgColor} text-white w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0`}>
-                    <info.icon size={20} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-gray-800 mb-1">{info.title}</h4>
-                    {info.details.map((detail, i) => (
-                      <p key={i} className="text-gray-600">{detail}</p>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
+          <ScrollAnimation animationType="fade-left">
+            <div>
+              <h3 className="text-2xl font-semibold text-tecnigrano-blue mb-8">Información de Contacto</h3>
+              
+              <div className="space-y-6">
+                {contactInfo.map((info, index) => (
+                  <ScrollAnimation key={index} animationType="fade-up" delay={index * 150}>
+                    <div className="flex items-start">
+                      <div className={`${info.bgColor} text-white w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0`}>
+                        <info.icon size={20} />
+                      </div>
+                      <div>
+                        <h4 className="font-semibold text-gray-800 mb-1">{info.title}</h4>
+                        {info.details.map((detail, i) => (
+                          <p key={i} className="text-gray-600">{detail}</p>
+                        ))}
+                      </div>
+                    </div>
+                  </ScrollAnimation>
+                ))}
+              </div>
 
-            {/* Google Maps Embed */}
-            <div className="mt-8">
+              {/* Google Maps Embed */}
+              <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d463515.65432!2d-108.502!3d25.622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDQ3JzQwLjciTiAxMDjCsDA2JzEyLjIiVw!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx"
@@ -168,9 +173,11 @@ export default function ContactSection() {
               </div>
             </div>
           </div>
+          </ScrollAnimation>
 
           {/* Contact Form */}
-          <div>
+          <ScrollAnimation animationType="fade-right" delay={200}>
+            <div>
             <div className="bg-white rounded-xl shadow-lg p-8">
               <h3 className="text-2xl font-semibold text-tecnigrano-blue mb-6">Solicitar Cotización</h3>
               
@@ -309,7 +316,8 @@ export default function ContactSection() {
                 </form>
               </Form>
             </div>
-          </div>
+            </div>
+          </ScrollAnimation>
         </div>
       </div>
     </section>
