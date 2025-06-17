@@ -158,18 +158,18 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Google Maps con ambas plantas Tecnigrano - solo pines */}
+              {/* Google Maps mostrando región de Sinaloa */}
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d462959.8064516129!2d-108.7!3d25.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!1i0!3m9!1m3!1s0x86ba2da967336533%3A0x76de041632318579!2sTECNIGRANO%20SA%20DE%20CV!3m2!1d25.7882088!2d-108.9004329!1m3!1s0x86bb86497a9580fd%3A0x4a77611471a36d33!2sTecnigrano%20Sa%20De%20Cv!3m2!1d25.4349573!2d-108.1020245!5e0!3m2!1ses!2smx!4v1677654321098!5m2!1ses!2smx"
+                  src="https://maps.google.com/maps?q=25.6,-108.5&z=8&output=embed"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Plantas Tecnigrano - Los Mochis y Guamúchil"
+                  title="Región de Sinaloa - Plantas Tecnigrano"
                   className="w-full h-64"
                 ></iframe>
               </div>
