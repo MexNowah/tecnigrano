@@ -13,12 +13,23 @@ export default function AboutSection() {
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <ScrollAnimation animationType="fade-left">
-            <div>
+            <div className="relative overflow-hidden rounded-xl shadow-lg group">
+              {/* Base image */}
               <img 
-                src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-                alt="Campos agrícolas mexicanos" 
-                className="rounded-xl shadow-lg w-full" 
+                src="/images/trucks_1.jpg" 
+                alt="Flota de camiones Tecnigrano" 
+                className="w-full h-auto transition-all duration-700 ease-in-out group-hover:scale-110 group-hover:opacity-80" 
               />
+              
+              {/* Overlay image that appears on hover */}
+              <img 
+                src="/images/trucks_2.jpg" 
+                alt="Operaciones de transporte Tecnigrano" 
+                className="absolute inset-0 w-full h-full object-cover opacity-0 transition-all duration-700 ease-in-out group-hover:opacity-100 group-hover:scale-105" 
+              />
+              
+              {/* Gradient overlay for better text readability if needed */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             </div>
           </ScrollAnimation>
           
