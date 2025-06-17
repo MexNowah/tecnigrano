@@ -20,13 +20,13 @@ const contactInfo = [
     title: "Plantas",
     items: [
       {
-        text: "Los Mochis - Internacional 1618, 81384 Ahome, Sinaloa",
-        href: "https://www.google.com/maps/place/Internacional+1618,+81384+Ahome,+Sin.,+México",
+        text: "Guamúchil - km, Núm. 11 Guamúchil 4, Morelos, Guamúchil, Sin.",
+        href: "https://www.google.com/maps/place/Tecnigrano+Sa+De+Cv/@25.4349573,-108.3821759,64400m/data=!3m1!1e3!4m10!1m2!2m1!1stecnigrano!3m6!1s0x86bb86497a9580fd:0x4a77611471a36d33!8m2!3d25.4349573!4d-108.1020245",
         type: "link"
       },
       {
-        text: "Guamúchil - Sinaloa, México", 
-        href: "https://www.google.com/maps/search/?api=1&query=25.447978513391618,-108.10339780146391",
+        text: "Los Mochis - México 15 1618, 81384 Juan José Ríos, Sin.", 
+        href: "https://www.google.com/maps/place/TECNIGRANO+SA+DE+CV/@25.7882088,-109.1805843,64210m/data=!3m1!1e3!4m10!1m2!2m1!1stecnigrano!3m6!1s0x86ba2da967336533:0x76de041632318579!8m2!3d25.7882088!4d-108.9004329",
         type: "link"
       }
     ],

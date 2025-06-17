@@ -104,9 +104,22 @@ export default function Footer() {
 
         <div className="border-t border-blue-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-blue-200 text-sm">
-              © 2024 Tecnigrano. Todos los derechos reservados.
-            </p>
+            <div className="text-center md:text-left">
+              <p className="text-blue-200 text-sm">
+                © 2024 Tecnigrano. Todos los derechos reservados.
+              </p>
+              <p className="text-blue-200 text-sm mt-1">
+                Creado por{" "}
+                <a 
+                  href="https://leancorp.com.mx" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-white hover:text-tecnigrano-yellow transition-colors underline"
+                >
+                  Leancorp.com.mx
+                </a>
+              </p>
+            </div>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link href="/aviso-privacidad" className="text-blue-200 hover:text-white text-sm transition-colors">
                 Aviso de Privacidad
