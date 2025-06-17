@@ -1,5 +1,6 @@
 import { Calculator } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ScrollAnimation } from "@/hooks/use-scroll-animation";
 
 export default function HeroSection() {
   const scrollToContact = () => {
@@ -20,23 +21,25 @@ export default function HeroSection() {
       />
       
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-3xl text-white">
-          <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-            Especialistas en <span className="text-tecnigrano-yellow">Granos</span> con +20 Años de Experiencia
-          </h1>
-          <p className="text-xl md:text-2xl mb-8 opacity-90">
-            Limpieza, criba, almacenaje y exportación de maíz, sorgo, garbanzo, trigo y frijol desde Sinaloa hacia más de 14 países del mundo.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Button 
-              onClick={scrollToContact}
-              className="bg-tecnigrano-red hover:bg-red-700 text-white px-8 py-4 text-lg font-semibold shadow-lg h-auto"
-            >
-              <Calculator className="mr-2" size={20} />
-              Solicitar Cotización
-            </Button>
+        <ScrollAnimation animationType="fade-up">
+          <div className="max-w-3xl text-white">
+            <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+              Especialistas en <span className="text-tecnigrano-yellow">Granos</span> con +20 Años de Experiencia
+            </h1>
+            <p className="text-xl md:text-2xl mb-8 opacity-90">
+              Limpieza, criba, almacenaje y exportación de maíz, sorgo, garbanzo, trigo y frijol desde Sinaloa hacia más de 14 países del mundo.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button 
+                onClick={scrollToContact}
+                className="bg-tecnigrano-red hover:bg-red-700 text-white px-8 py-4 text-lg font-semibold shadow-lg h-auto"
+              >
+                <Calculator className="mr-2" size={20} />
+                Solicitar Cotización
+              </Button>
+            </div>
           </div>
-        </div>
+        </ScrollAnimation>
       </div>
     </section>
   );
