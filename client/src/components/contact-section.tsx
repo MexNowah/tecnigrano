@@ -18,28 +18,45 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Plantas",
-    details: [
-      "Los Mochis - Internacional 1618, 81384 Ahome, Sinaloa", 
-      "Guamúchil - Sinaloa, México"
+    items: [
+      {
+        text: "Los Mochis - Internacional 1618, 81384 Ahome, Sinaloa",
+        href: "https://www.google.com/maps/place/Internacional+1618,+81384+Ahome,+Sin.,+México",
+        type: "link"
+      },
+      {
+        text: "Guamúchil - Sinaloa, México", 
+        href: "https://www.google.com/maps/search/?api=1&query=25.447978513391618,-108.10339780146391",
+        type: "link"
+      }
     ],
     bgColor: "bg-tecnigrano-blue"
   },
   {
     icon: Phone,
     title: "Teléfonos",
-    details: ["+52 (667) 123-4567", "+52 (667) 890-1234"],
+    items: [
+      { text: "+52 668 111 0024", href: "tel:+526681110024", type: "tel" },
+      { text: "+52 (667) 890-1234", href: "tel:+526678901234", type: "tel" }
+    ],
     bgColor: "bg-tecnigrano-red"
   },
   {
     icon: Mail,
     title: "Email",
-    details: ["ventas@tecnigrano.com.mx", "info@tecnigrano.com.mx"],
+    items: [
+      { text: "ventas@tecnigrano.com.mx", href: "mailto:ventas@tecnigrano.com.mx", type: "email" },
+      { text: "info@tecnigrano.com.mx", href: "mailto:info@tecnigrano.com.mx", type: "email" }
+    ],
     bgColor: "bg-tecnigrano-yellow text-tecnigrano-blue"
   },
   {
     icon: Clock,
     title: "Horarios",
-    details: ["Lunes a Viernes: 8:00 AM - 6:00 PM", "Sábados: 8:00 AM - 2:00 PM"],
+    items: [
+      { text: "Lunes a Viernes: 8:00 AM - 6:00 PM", type: "text" },
+      { text: "Sábados: 8:00 AM - 2:00 PM", type: "text" }
+    ],
     bgColor: "bg-tecnigrano-blue"
   }
 ];
@@ -119,8 +136,21 @@ export default function ContactSection() {
                       </div>
                       <div>
                         <h4 className="font-semibold text-gray-800 mb-1">{info.title}</h4>
-                        {info.details.map((detail, i) => (
-                          <p key={i} className="text-gray-600">{detail}</p>
+                        {info.items.map((item, i) => (
+                          <div key={i} className="text-gray-600">
+                            {item.type === 'text' ? (
+                              <p>{item.text}</p>
+                            ) : (
+                              <a 
+                                href={item.href}
+                                target={item.type === 'link' ? '_blank' : undefined}
+                                rel={item.type === 'link' ? 'noopener noreferrer' : undefined}
+                                className="hover:text-tecnigrano-blue transition-colors cursor-pointer"
+                              >
+                                {item.text}
+                              </a>
+                            )}
+                          </div>
                         ))}
                       </div>
                     </div>
