@@ -158,18 +158,18 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Google Maps mostrando región de Sinaloa */}
+              {/* Google Maps con ubicaciones reales de Tecnigrano */}
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d925947.8064516461!2d-109.5!3d25.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU2luYWxvYSwgTcOpeGljbw!5e0!3m2!1ses!2smx!4v1234567890123!5m2!1ses!2smx"
+                  src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d462959.8064516129!2d-108.7!3d25.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e6!4m3!3m2!1d25.7882088!2d-108.9004329!4m5!1s0x86bb86497a9580fd%3A0x4a77611471a36d33!2sTecnigrano%20Sa%20De%20Cv%2C%20Guam%C3%BAchil%2C%20Sin.%2C%20Mexico!3m2!1d25.4349573!2d-108.1020245!5e0!3m2!1ses!2smx!4v1677654321098!5m2!1ses!2smx"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Región de Sinaloa - Plantas Tecnigrano"
+                  title="Plantas Tecnigrano - Los Mochis y Guamúchil"
                   className="w-full h-64"
                 ></iframe>
               </div>
