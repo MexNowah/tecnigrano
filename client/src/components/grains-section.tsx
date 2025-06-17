@@ -63,11 +63,11 @@ function GrainStatCard({ stat, delay }: GrainStatCardProps) {
 export default function GrainsSection() {
   return (
     <section id="granos" className="py-20 relative overflow-hidden">
-      {/* Background with grain field image */}
+      {/* Background with garbanzo field image */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `linear-gradient(rgba(3, 78, 162, 0.9), rgba(3, 78, 162, 0.8)), url('https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080')`
+          backgroundImage: `linear-gradient(rgba(3, 78, 162, 0.9), rgba(3, 78, 162, 0.8)), url('/images/products/garbanzo_background.jpg')`
         }}
       />
       
