@@ -158,42 +158,20 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Mapa interactivo de ubicaciones */}
+              {/* Google Maps mostrando región de Sinaloa */}
               <div className="mt-8">
-              <div className="rounded-lg overflow-hidden shadow-lg bg-gray-100 h-64 relative">
-                {/* Imagen de mapa de Sinaloa como fondo */}
-                <div className="absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
-                  <div className="text-center space-y-4">
-                    <h3 className="text-lg font-semibold text-tecnigrano-blue">Nuestras Plantas en Sinaloa</h3>
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                      <div className="bg-white p-3 rounded-lg shadow-sm">
-                        <h4 className="font-semibold text-tecnigrano-blue text-sm">📍 Los Mochis</h4>
-                        <p className="text-xs text-gray-600">25.7962°N, 108.9004°W</p>
-                        <a 
-                          href="https://www.google.com/maps/place/25.7962459,-108.9004329"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-xs text-blue-600 hover:underline"
-                        >
-                          Ver en Maps
-                        </a>
-                      </div>
-                      <div className="bg-white p-3 rounded-lg shadow-sm">
-                        <h4 className="font-semibold text-tecnigrano-blue text-sm">📍 Guamúchil</h4>
-                        <p className="text-xs text-gray-600">25.4479°N, 108.1033°W</p>
-                        <a 
-                          href="https://www.google.com/maps/place/25.4479785,-108.1033978"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-xs text-blue-600 hover:underline"
-                        >
-                          Ver en Maps
-                        </a>
-                      </div>
-                    </div>
-                    <p className="text-sm text-gray-600">Haz clic en "Ver en Maps" para abrir la ubicación exacta</p>
-                  </div>
-                </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d925947.8064516461!2d-109.5!3d25.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zU2luYWxvYSwgTcOpeGljbw!5e0!3m2!1ses!2smx!4v1234567890123!5m2!1ses!2smx"
+                  width="100%"
+                  height="300"
+                  style={{ border: 0 }}
+                  allowFullScreen={true}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Región de Sinaloa - Plantas Tecnigrano"
+                  className="w-full h-64"
+                ></iframe>
               </div>
               <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="bg-white p-4 rounded-lg shadow-sm border">
