@@ -1,5 +1,6 @@
 import { MapPin } from "lucide-react";
 import { ScrollAnimation } from "@/hooks/use-scroll-animation";
+import { useCounterAnimation } from "@/hooks/use-counter-animation";
 
 const exportCountries = [
   "Estados Unidos", "Canadá", "Japón", "Corea del Sur",
@@ -7,11 +8,35 @@ const exportCountries = [
 ];
 
 const stats = [
-  { value: "20,000 TON", label: "Criba Total" },
-  { value: "15,000 TON", label: "Comercialización" },
-  { value: "12,000 TON", label: "Almacenamiento Los Mochis" },
-  { value: "6,000 TON", label: "Almacenamiento Guamúchil" }
+  { value: 20000, label: "Criba Total", suffix: " TON" },
+  { value: 15000, label: "Comercialización", suffix: " TON" },
+  { value: 12000, label: "Almacenamiento Los Mochis", suffix: " TON" },
+  { value: 6000, label: "Almacenamiento Guamúchil", suffix: " TON" }
 ];
+
+interface StatCardProps {
+  stat: { value: number; label: string; suffix: string };
+  delay: number;
+}
+
+function StatCard({ stat, delay }: StatCardProps) {
+  const { ref, count } = useCounterAnimation(stat.value, 2000);
+
+  const formatNumber = (num: number) => {
+    return num.toLocaleString('es-MX');
+  };
+
+  return (
+    <ScrollAnimation animationType="scale" delay={delay}>
+      <div ref={ref} className="bg-white p-6 rounded-lg shadow-md text-center aspect-square flex flex-col justify-center">
+        <div className="text-2xl font-bold text-tecnigrano-red mb-2">
+          +{formatNumber(count)}{stat.suffix}
+        </div>
+        <div className="text-gray-600 text-sm leading-tight">{stat.label}</div>
+      </div>
+    </ScrollAnimation>
+  );
+}
 
 export default function ExportSection() {
   return (
@@ -47,12 +72,7 @@ export default function ExportSection() {
 
               <div className="grid grid-cols-2 gap-4 mb-8">
                 {stats.map((stat, index) => (
-                  <ScrollAnimation key={index} animationType="scale" delay={index * 100}>
-                    <div className="bg-white p-4 rounded-lg shadow-md text-center">
-                      <div className="text-lg font-bold text-tecnigrano-red mb-1">{stat.value}</div>
-                      <div className="text-gray-600 text-sm">{stat.label}</div>
-                    </div>
-                  </ScrollAnimation>
+                  <StatCard key={index} stat={stat} delay={index * 100} />
                 ))}
               </div>
 
