@@ -32,28 +32,7 @@ const services = [
   }
 ];
 
-const grainTypes = [
-  {
-    name: "Garbanzo",
-    image: "/images/products/garbanzo.jpg",
-    alt: "Garbanzo"
-  },
-  {
-    name: "Frijol Higuera",
-    image: "/images/products/frijol_higera.jpg",
-    alt: "Frijol Higuera"
-  },
-  {
-    name: "Frijol Reyna",
-    image: "/images/products/frijo_reyna.jpg",
-    alt: "Frijol Reyna"
-  },
-  {
-    name: "Frijol Pinto",
-    image: "/images/products/frijol_pinto.jpg",
-    alt: "Frijol Pinto"
-  }
-];
+
 
 export default function ServicesSection() {
   return (
@@ -85,26 +64,7 @@ export default function ServicesSection() {
           ))}
         </div>
 
-        {/* Grain Types Section */}
-        <ScrollAnimation animationType="fade-up" delay={400}>
-          <div className="mt-16">
-            <h3 className="text-2xl font-semibold text-center text-gray-800 mb-8">Tipos de Granos que Manejamos</h3>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              {grainTypes.map((grain, index) => (
-                <ScrollAnimation key={index} animationType="fade-up" delay={index * 150}>
-                  <div className="text-center">
-                    <img 
-                      src={grain.image} 
-                      alt={grain.alt} 
-                      className="rounded-lg mb-3 w-full h-32 object-cover" 
-                    />
-                    <h4 className="font-semibold text-tecnigrano-blue">{grain.name}</h4>
-                  </div>
-                </ScrollAnimation>
-              ))}
-            </div>
-          </div>
-        </ScrollAnimation>
+
       </div>
     </section>
   );
