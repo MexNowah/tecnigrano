@@ -158,11 +158,11 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Google Maps Embed */}
+              {/* Google Maps Embed with both locations */}
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d463515.65432!2d-108.502!3d25.622!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDQ3JzQwLjciTiAxMDjCsDA2JzEyLjIiVw!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d926967.8064516461!2d-109.08896847687501!3d25.622127199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0x86bbe3d6e5c5a5b5%3A0x12345!2sTeconigrano%2C+Los+Mochis%2C+Sin.!3m2!1d25.7962459!2d-108.9004329!4m5!1s0x86bbf2d6e5c5a5b5%3A0x67890!2sTeconigrano%2C+Guam%C3%BAchil%2C+Sin.!3m2!1d25.4479785!2d-108.1033978!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
@@ -176,10 +176,9 @@ export default function ContactSection() {
               <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="bg-white p-4 rounded-lg shadow-sm border">
                   <h4 className="font-semibold text-tecnigrano-blue mb-2">🏭 Planta Los Mochis</h4>
-                  <p className="text-sm text-gray-600 mb-2">Internacional 1618, 81384 Ahome, Sinaloa</p>
-                  <p className="text-xs text-gray-500 mb-2">25.79624592471756, -108.90043291049973</p>
+                  <p className="text-sm text-gray-600 mb-2">México 15 1618, 81384 Juan José Ríos, Sin.</p>
                   <a 
-                    href="https://www.google.com/maps/search/?api=1&query=25.79624592471756,-108.90043291049973"
+                    href="https://www.google.com/maps/search/?api=1&query=Tecnigrano+Los+Mochis"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-tecnigrano-blue hover:underline text-sm"
@@ -189,10 +188,9 @@ export default function ContactSection() {
                 </div>
                 <div className="bg-white p-4 rounded-lg shadow-sm border">
                   <h4 className="font-semibold text-tecnigrano-blue mb-2">🏭 Planta Guamúchil</h4>
-                  <p className="text-sm text-gray-600 mb-2">Guamúchil, Sinaloa</p>
-                  <p className="text-xs text-gray-500 mb-2">25.447978513391618, -108.10339780146391</p>
+                  <p className="text-sm text-gray-600 mb-2">km, Núm. 11 Guamúchil 4, Morelos, Guamúchil, Sin.</p>
                   <a 
-                    href="https://www.google.com/maps/search/?api=1&query=25.447978513391618,-108.10339780146391"
+                    href="https://www.google.com/maps/search/?api=1&query=Tecnigrano+Guamúchil"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-tecnigrano-blue hover:underline text-sm"
