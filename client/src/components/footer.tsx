@@ -81,6 +81,17 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center">
+                <MapPin className="mr-2" size={16} />
+                <a 
+                  href="https://www.google.com/maps/search/?api=1&query=Tecnigrano+Los+Mochis"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Los Mochis, Sinaloa
+                </a>
+              </li>
+              <li className="flex items-center">
                 <Phone className="mr-2" size={16} />
                 <a 
                   href="tel:+526681110024"
