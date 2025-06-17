@@ -158,20 +158,42 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Google Maps with both Tecnigrano plant locations */}
+              {/* Mapa interactivo de ubicaciones */}
               <div className="mt-8">
-              <div className="rounded-lg overflow-hidden shadow-lg">
-                <iframe
-                  src="https://maps.google.com/maps?width=100%25&amp;height=300&amp;hl=es&amp;q=25.7962459,-108.9004329+(Tecnigrano%20Los%20Mochis)+25.4479785,-108.1033978+(Tecnigrano%20Guam%C3%BAchil)&amp;t=&amp;z=8&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
-                  width="100%"
-                  height="300"
-                  style={{ border: 0 }}
-                  allowFullScreen={true}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Plantas Tecnigrano - Los Mochis y Guamúchil"
-                  className="w-full h-64"
-                ></iframe>
+              <div className="rounded-lg overflow-hidden shadow-lg bg-gray-100 h-64 relative">
+                {/* Imagen de mapa de Sinaloa como fondo */}
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                  <div className="text-center space-y-4">
+                    <h3 className="text-lg font-semibold text-tecnigrano-blue">Nuestras Plantas en Sinaloa</h3>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="bg-white p-3 rounded-lg shadow-sm">
+                        <h4 className="font-semibold text-tecnigrano-blue text-sm">📍 Los Mochis</h4>
+                        <p className="text-xs text-gray-600">25.7962°N, 108.9004°W</p>
+                        <a 
+                          href="https://www.google.com/maps/place/25.7962459,-108.9004329"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-blue-600 hover:underline"
+                        >
+                          Ver en Maps
+                        </a>
+                      </div>
+                      <div className="bg-white p-3 rounded-lg shadow-sm">
+                        <h4 className="font-semibold text-tecnigrano-blue text-sm">📍 Guamúchil</h4>
+                        <p className="text-xs text-gray-600">25.4479°N, 108.1033°W</p>
+                        <a 
+                          href="https://www.google.com/maps/place/25.4479785,-108.1033978"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-blue-600 hover:underline"
+                        >
+                          Ver en Maps
+                        </a>
+                      </div>
+                    </div>
+                    <p className="text-sm text-gray-600">Haz clic en "Ver en Maps" para abrir la ubicación exacta</p>
+                  </div>
+                </div>
               </div>
               <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="bg-white p-4 rounded-lg shadow-sm border">
