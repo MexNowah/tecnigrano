@@ -158,11 +158,11 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Google Maps Embed showing Sinaloa region */}
+              {/* Google Maps showing Sinaloa region */}
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d925947.4621391631!2d-109.08896847687501!3d25.622127199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDM3JzE5LjciTiAxMDjCsDA2JzEyLjIiVw!5e0!3m2!1ses!2smx!4v1677123456789!5m2!1ses!2smx"
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d462959.8064516129!2d-108.55218749999999!3d25.622127200000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2smx!4v1677123456789!5m2!1ses!2smx"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
