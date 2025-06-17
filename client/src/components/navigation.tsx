@@ -25,9 +25,9 @@ export default function Navigation() {
   const navigationItems = [
     { id: "inicio", label: "Inicio" },
     { id: "nosotros", label: "Nosotros" },
+    { id: "granos", label: "Granos" },
     { id: "servicios", label: "Servicios" },
     { id: "exportacion", label: "Exportación" },
-    { id: "clientes", label: "Clientes" },
     { id: "contacto", label: "Contacto" },
   ];
 

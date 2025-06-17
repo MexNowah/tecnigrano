@@ -105,6 +105,7 @@ This is a full-stack web application for Tecnigrano, a Mexican grain processing 
 
 Changelog:
 - June 16, 2025. Initial setup
+- June 17, 2025. Added dedicated Grains section with animated statistics, product showcase, and quality process highlights
 
 # User Preferences
 
