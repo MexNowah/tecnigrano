@@ -72,12 +72,12 @@ export default function Footer() {
               <li className="flex items-center">
                 <MapPin className="mr-2" size={16} />
                 <a 
-                  href="https://www.google.com/maps/place/Internacional+1618,+81384+Ahome,+Sin.,+México"
+                  href="https://www.google.com/maps/place/25.4349573,-108.1020245/@25.4349573,-108.1020245,17z"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors"
                 >
-                  Internacional 1618, Ahome, Sinaloa
+                  Guamúchil, Sinaloa
                 </a>
               </li>
               <li className="flex items-center">
