@@ -22,7 +22,12 @@ export default function Footer() {
               Especialistas en granos con más de 20 años de experiencia en Sinaloa, México.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="text-blue-200 hover:text-white transition-colors">
+              <a 
+                href="https://www.facebook.com/share/1BVX1We25X/" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-200 hover:text-white transition-colors"
+              >
                 <Facebook size={24} />
               </a>
               <a href="#" className="text-blue-200 hover:text-white transition-colors">
