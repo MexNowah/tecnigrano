@@ -158,19 +158,20 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Google Maps mostrando región de Sinaloa */}
+              {/* Mapa de ubicaciones Tecnigrano */}
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://maps.google.com/maps?q=25.6,-108.5&z=8&output=embed"
                   width="100%"
                   height="300"
+                  frameBorder="0"
+                  scrolling="no"
+                  marginHeight="0"
+                  marginWidth="0"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-109.5%2C25.2%2C-107.8%2C26.0&amp;layer=mapnik&amp;marker=25.7882088%2C-108.9004329&amp;marker=25.4349573%2C-108.1020245"
                   style={{ border: 0 }}
-                  allowFullScreen={true}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="Región de Sinaloa - Plantas Tecnigrano"
                   className="w-full h-64"
+                  title="Plantas Tecnigrano - Los Mochis y Guamúchil"
                 ></iframe>
               </div>
               <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
