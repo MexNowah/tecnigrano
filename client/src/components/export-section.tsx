@@ -29,8 +29,11 @@ function StatCard({ stat, delay }: StatCardProps) {
   return (
     <ScrollAnimation animationType="scale" delay={delay}>
       <div ref={ref} className="bg-white p-6 rounded-lg shadow-md text-center h-32 flex flex-col justify-center">
-        <div className="text-2xl font-bold text-tecnigrano-red mb-2">
-          +{formatNumber(count)}{stat.suffix}
+        <div className="text-2xl font-bold text-tecnigrano-red mb-1">
+          +{formatNumber(count)}
+        </div>
+        <div className="text-lg font-semibold text-tecnigrano-blue mb-2">
+          {stat.suffix.trim()}
         </div>
         <div className="text-gray-600 text-sm leading-tight">{stat.label}</div>
       </div>
