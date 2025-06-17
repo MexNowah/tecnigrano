@@ -1,4 +1,4 @@
-import { Facebook, Linkedin, MessageCircle, MapPin, Phone, Mail } from "lucide-react";
+import { Facebook, MessageCircle, MapPin, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
 
 const services = ["Criba de Granos", "Limpieza", "Almacenaje", "Exportación"];
@@ -30,10 +30,12 @@ export default function Footer() {
               >
                 <Facebook size={24} />
               </a>
-              <a href="#" className="text-blue-200 hover:text-white transition-colors">
-                <Linkedin size={24} />
-              </a>
-              <a href="#" className="text-blue-200 hover:text-white transition-colors">
+              <a 
+                href="https://wa.me/526681110024?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20los%20servicios%20de%20Tecnigrano"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-200 hover:text-white transition-colors"
+              >
                 <MessageCircle size={24} />
               </a>
             </div>
