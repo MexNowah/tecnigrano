@@ -158,18 +158,18 @@ export default function ContactSection() {
                 ))}
               </div>
 
-              {/* Google Maps Embed with both locations */}
+              {/* Google Maps Embed showing Sinaloa region */}
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d926967.8064516461!2d-109.08896847687501!3d25.622127199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0x86bbe3d6e5c5a5b5%3A0x12345!2sTeconigrano%2C+Los+Mochis%2C+Sin.!3m2!1d25.7962459!2d-108.9004329!4m5!1s0x86bbf2d6e5c5a5b5%3A0x67890!2sTeconigrano%2C+Guam%C3%BAchil%2C+Sin.!3m2!1d25.4479785!2d-108.1033978!5e0!3m2!1sen!2smx!4v1677123456789!5m2!1sen!2smx"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d925947.4621391631!2d-109.08896847687501!3d25.622127199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDM3JzE5LjciTiAxMDjCsDA2JzEyLjIiVw!5e0!3m2!1ses!2smx!4v1677123456789!5m2!1ses!2smx"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Plantas de Tecnigrano - Los Mochis y Guamúchil"
+                  title="Ubicación de Plantas Tecnigrano en Sinaloa"
                   className="w-full h-64"
                 ></iframe>
               </div>
