@@ -106,6 +106,9 @@ This is a full-stack web application for Tecnigrano, a Mexican grain processing 
 Changelog:
 - June 16, 2025. Initial setup
 - June 17, 2025. Added dedicated Grains section with animated statistics, product showcase, and quality process highlights
+- June 17, 2025. Fixed Google Maps links with simplified format to avoid recurring 'pb' parameter errors
+- June 17, 2025. Improved statistics cards animations by separating numbers and "TON" units on different lines
+- June 17, 2025. Corrected footer grains to match actual company products (Garbanzo, Frijol Higuera, Frijol Reyna, Frijol Pinto)
 
 # User Preferences
 
