@@ -49,7 +49,7 @@ export default function Navigation() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="text-gray-700 hover:text-tecnigrano-blue transition-colors"
+                className="text-tecnigrano-blue hover:text-tecnigrano-red transition-colors font-medium"
               >
                 {item.label}
               </button>
@@ -72,7 +72,7 @@ export default function Navigation() {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="block w-full text-left py-2 text-gray-700 hover:text-tecnigrano-blue transition-colors"
+                className="block w-full text-left py-2 text-tecnigrano-blue hover:text-tecnigrano-red transition-colors font-medium"
               >
                 {item.label}
               </button>
