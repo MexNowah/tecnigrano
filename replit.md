@@ -109,6 +109,8 @@ Changelog:
 - June 17, 2025. Fixed Google Maps links with simplified format to avoid recurring 'pb' parameter errors
 - June 17, 2025. Improved statistics cards animations by separating numbers and "TON" units on different lines
 - June 17, 2025. Corrected footer grains to match actual company products (Garbanzo, Frijol Higuera, Frijol Reyna, Frijol Pinto)
+- June 17, 2025. Enhanced navigation with blue header links and improved visibility
+- June 17, 2025. Implemented SEO optimization with logo_seo.png for social media previews and search engines
 
 # User Preferences
 
