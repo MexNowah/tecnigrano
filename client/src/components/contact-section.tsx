@@ -162,14 +162,14 @@ export default function ContactSection() {
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d462959.8064516129!2d-108.55218749999999!3d25.622127200000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2smx!4v1677123456789!5m2!1ses!2smx"
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d460000!2d-108.5!3d25.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2smx"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
                   allowFullScreen={true}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Ubicación de Plantas Tecnigrano en Sinaloa"
+                  title="Región de Sinaloa - Plantas Tecnigrano"
                   className="w-full h-64"
                 ></iframe>
               </div>
@@ -177,26 +177,46 @@ export default function ContactSection() {
                 <div className="bg-white p-4 rounded-lg shadow-sm border">
                   <h4 className="font-semibold text-tecnigrano-blue mb-2">🏭 Planta Los Mochis</h4>
                   <p className="text-sm text-gray-600 mb-2">México 15 1618, 81384 Juan José Ríos, Sin.</p>
-                  <a 
-                    href="https://www.google.com/maps/search/?api=1&query=Tecnigrano+Los+Mochis"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-tecnigrano-blue hover:underline text-sm"
-                  >
-                    Ver en Google Maps
-                  </a>
+                  <div className="flex gap-2 mt-3">
+                    <a 
+                      href="https://www.google.com/maps/place/M%C3%A9xico+15+1618,+81384+Juan+Jos%C3%A9+R%C3%ADos,+Sin.,+M%C3%A9xico/@25.796245,-108.900432,17z"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 bg-blue-600 text-white px-3 py-1.5 rounded text-sm hover:bg-blue-700 transition-colors"
+                    >
+                      📍 Ver Ubicación
+                    </a>
+                    <a 
+                      href="https://www.google.com/maps/dir//M%C3%A9xico+15+1618,+81384+Juan+Jos%C3%A9+R%C3%ADos,+Sin.,+M%C3%A9xico"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 bg-green-600 text-white px-3 py-1.5 rounded text-sm hover:bg-green-700 transition-colors"
+                    >
+                      🚗 Cómo Llegar
+                    </a>
+                  </div>
                 </div>
                 <div className="bg-white p-4 rounded-lg shadow-sm border">
                   <h4 className="font-semibold text-tecnigrano-blue mb-2">🏭 Planta Guamúchil</h4>
                   <p className="text-sm text-gray-600 mb-2">km, Núm. 11 Guamúchil 4, Morelos, Guamúchil, Sin.</p>
-                  <a 
-                    href="https://www.google.com/maps/search/?api=1&query=Tecnigrano+Guamúchil"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-tecnigrano-blue hover:underline text-sm"
-                  >
-                    Ver en Google Maps
-                  </a>
+                  <div className="flex gap-2 mt-3">
+                    <a 
+                      href="https://www.google.com/maps/place/N%C3%BAm.+11+Guam%C3%BAchil+4,+Morelos,+Guam%C3%BAchil,+Sin.,+M%C3%A9xico/@25.447978,-108.103397,17z"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 bg-blue-600 text-white px-3 py-1.5 rounded text-sm hover:bg-blue-700 transition-colors"
+                    >
+                      📍 Ver Ubicación
+                    </a>
+                    <a 
+                      href="https://www.google.com/maps/dir//N%C3%BAm.+11+Guam%C3%BAchil+4,+Morelos,+Guam%C3%BAchil,+Sin.,+M%C3%A9xico"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 bg-green-600 text-white px-3 py-1.5 rounded text-sm hover:bg-green-700 transition-colors"
+                    >
+                      🚗 Cómo Llegar
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
