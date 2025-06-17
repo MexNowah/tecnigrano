@@ -162,7 +162,7 @@ export default function ContactSection() {
               <div className="mt-8">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m34!1m12!1m3!1d462959.8064516129!2d-109.08896847687501!3d25.622127199999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m19!3e6!4m8!1m0!1m5!1s0x86bbcf8a8e5c3a7b%3A0x8a8e5c3a7b8e5c3a!2s25.7962459%2C-108.9004329!3m2!1d25.7962459!2d-108.9004329!4m8!1m0!1m5!1s0x86bbf2d6e5c5a5b5%3A0xd6e5c5a5b5e5c5a5!2s25.4479785%2C-108.1033978!3m2!1d25.4479785!2d-108.1033978!5e0!3m2!1ses!2smx!4v1677654321098!5m2!1ses!2smx"
+                  src="https://maps.google.com/maps?width=100%25&amp;height=300&amp;hl=es&amp;q=25.7962459,-108.9004329+(Tecnigrano%20Los%20Mochis)+25.4479785,-108.1033978+(Tecnigrano%20Guam%C3%BAchil)&amp;t=&amp;z=8&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"
                   width="100%"
                   height="300"
                   style={{ border: 0 }}
