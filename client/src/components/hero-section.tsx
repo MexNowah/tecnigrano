@@ -6,7 +6,9 @@ import { useState, useEffect } from "react";
 const heroImages = [
   '/images/swiper/swiper_1.jpg',
   '/images/swiper/swiper_2.jpg',
-  '/images/swiper/swiper_3.jpg'
+  '/images/swiper/swiper_3.jpg',
+  '/images/swiper/swiper_4.jpg',
+  '/images/swiper/swiper_5.jpg'
 ];
 
 export default function HeroSection() {
