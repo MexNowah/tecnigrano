@@ -17,16 +17,16 @@ const services = [
     iconColor: "text-white"
   },
   {
-    icon: Droplets,
-    title: "Conservación",
-    description: "Técnicas avanzadas de conservación para mantener la frescura y calidad de los granos durante el almacenamiento.",
+    icon: Warehouse,
+    title: "Almacenaje y Conservación",
+    description: "Instalaciones modernas con control de temperatura, humedad y técnicas avanzadas para preservar la calidad de los granos.",
     bgColor: "bg-tecnigrano-yellow",
     iconColor: "text-white"
   },
   {
-    icon: Warehouse,
-    title: "Almacenaje",
-    description: "Instalaciones modernas con control de temperatura y humedad para preservar las propiedades de los granos.",
+    icon: Zap,
+    title: "Logística",
+    description: "Manejo eficiente y transporte especializado de granos con equipos modernos y rutas optimizadas.",
     bgColor: "bg-tecnigrano-blue",
     iconColor: "text-white"
   },
