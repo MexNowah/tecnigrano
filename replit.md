@@ -117,6 +117,7 @@ Changelog:
 - January 23, 2025. Reorganized statistics: Comercialización 25K TON, Capacidad Criba 20K TON, Almacenamiento Total 18K TON with brand color coding
 - January 23, 2025. Added new product "Mitades de Garbanzo" to grains section and footer
 - January 23, 2025. Combined Almacenaje and Conservación services, added Logística for grain movement
+- January 23, 2025. Implemented automatic hero background slider with 5 images cycling every 3 seconds
 
 # User Preferences
 

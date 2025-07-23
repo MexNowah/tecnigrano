@@ -1,8 +1,29 @@
 import { Calculator } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ScrollAnimation } from "@/hooks/use-scroll-animation";
+import { useState, useEffect } from "react";
+
+const heroImages = [
+  '/images/hero_background.png',
+  '/images/trucks_1.jpg',
+  '/images/trucks_2.jpg',
+  '/images/products/garbanzo_background.jpg',
+  '/images/products/garbanzo.jpg'
+];
 
 export default function HeroSection() {
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImageIndex((prevIndex) => 
+        prevIndex === heroImages.length - 1 ? 0 : prevIndex + 1
+      );
+    }, 3000); // Change every 3 seconds
+
+    return () => clearInterval(interval);
+  }, []);
+
   const scrollToContact = () => {
     const element = document.getElementById("contacto");
     if (element) {
@@ -11,14 +32,19 @@ export default function HeroSection() {
   };
 
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center">
-      {/* Background Image with Dark Overlay */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/images/hero_background.png')`
-        }}
-      />
+    <section id="inicio" className="relative min-h-screen flex items-center overflow-hidden">
+      {/* Background Image Slider */}
+      {heroImages.map((image, index) => (
+        <div
+          key={index}
+          className={`absolute inset-0 bg-cover bg-center bg-no-repeat transition-opacity duration-1000 ${
+            index === currentImageIndex ? 'opacity-100' : 'opacity-0'
+          }`}
+          style={{
+            backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('${image}')`
+          }}
+        />
+      ))}
       
       <div className="container mx-auto px-4 relative z-10">
         <ScrollAnimation animationType="fade-up">
