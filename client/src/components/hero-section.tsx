@@ -4,11 +4,11 @@ import { ScrollAnimation } from "@/hooks/use-scroll-animation";
 import { useState, useEffect } from "react";
 
 const heroImages = [
-  '/images/swiper/1.jpg',
-  '/images/swiper/2.jpg',
-  '/images/swiper/3.jpg',
-  '/images/swiper/4.jpg',
-  '/images/swiper/5.jpg'
+  '/images/swiper/swiper_1.jpg',
+  '/images/swiper/swiper_2.jpg',
+  '/images/swiper/swiper_3.jpg',
+  '/images/swiper/swiper_4.jpg',
+  '/images/swiper/swiper_5.jpg'
 ];
 
 export default function HeroSection() {
