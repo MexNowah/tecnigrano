@@ -3,8 +3,7 @@ import { ScrollAnimation } from "@/hooks/use-scroll-animation";
 import { useCounterAnimation } from "@/hooks/use-counter-animation";
 
 const exportCountries = [
-  "Estados Unidos", "Canadá", "Japón", "Corea del Sur",
-  "España", "Colombia", "Perú", "Chile"
+  "Estados Unidos", "Colombia", "Perú", "Turquía", "Argentina"
 ];
 
 const stats = [
@@ -89,7 +88,7 @@ export default function ExportSection() {
                       </div>
                     ))}
                   </div>
-                  <div className="mt-3 text-sm text-gray-500">+ 6 países más</div>
+                  <div className="mt-3 text-sm text-gray-500">+ 10 países más</div>
                 </div>
               </ScrollAnimation>
             </div>
