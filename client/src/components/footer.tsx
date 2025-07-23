@@ -1,7 +1,7 @@
 import { Facebook, MessageCircle, MapPin, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
 
-const services = ["Criba de Granos", "Limpieza", "Almacenaje", "Exportación"];
+const services = ["Compra de Granos", "Limpieza", "Conservación", "Almacenaje", "Comercialización"];
 const grains = ["Garbanzo", "Frijol Higuera", "Frijol Reyna", "Frijol Pinto"];
 
 export default function Footer() {

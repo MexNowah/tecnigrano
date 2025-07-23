@@ -8,14 +8,13 @@ const exportCountries = [
 ];
 
 const stats = [
-  { value: 20000, label: "Criba Total", suffix: " TON" },
-  { value: 15000, label: "Comercialización", suffix: " TON" },
-  { value: 12000, label: "Almacenamiento Los Mochis", suffix: " TON" },
-  { value: 6000, label: "Almacenamiento Guamúchil", suffix: " TON" }
+  { value: 25000, label: "Comercialización", suffix: " TON", bgColor: "bg-tecnigrano-red" },
+  { value: 20000, label: "Capacidad de Criba", suffix: " TON", bgColor: "bg-tecnigrano-blue" },
+  { value: 18000, label: "Almacenamiento Total", suffix: " TON", bgColor: "bg-tecnigrano-yellow" }
 ];
 
 interface StatCardProps {
-  stat: { value: number; label: string; suffix: string };
+  stat: { value: number; label: string; suffix: string; bgColor: string };
   delay: number;
 }
 
@@ -28,14 +27,14 @@ function StatCard({ stat, delay }: StatCardProps) {
 
   return (
     <ScrollAnimation animationType="scale" delay={delay}>
-      <div ref={ref} className="bg-white p-6 rounded-lg shadow-md text-center h-32 flex flex-col justify-center">
-        <div className="text-2xl font-bold text-tecnigrano-red mb-1">
+      <div ref={ref} className={`${stat.bgColor} p-6 rounded-lg shadow-md text-center h-32 flex flex-col justify-center text-white`}>
+        <div className="text-2xl font-bold mb-1">
           +{formatNumber(count)}
         </div>
-        <div className="text-lg font-semibold text-tecnigrano-blue mb-2">
+        <div className="text-lg font-semibold mb-2">
           {stat.suffix.trim()}
         </div>
-        <div className="text-gray-600 text-sm leading-tight">{stat.label}</div>
+        <div className="text-white/90 text-sm leading-tight">{stat.label}</div>
       </div>
     </ScrollAnimation>
   );

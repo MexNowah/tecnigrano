@@ -3,9 +3,9 @@ import { ScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const services = [
   {
-    icon: Filter,
-    title: "Criba de Granos",
-    description: "Clasificación y separación precisa de granos usando tecnología avanzada para garantizar la máxima calidad y pureza.",
+    icon: Package,
+    title: "Compra de Granos",
+    description: "Adquisición directa de granos de productores locales con los mejores precios y calidad garantizada.",
     bgColor: "bg-tecnigrano-blue",
     iconColor: "text-white"
   },
@@ -17,17 +17,24 @@ const services = [
     iconColor: "text-white"
   },
   {
-    icon: Warehouse,
-    title: "Almacenaje",
-    description: "Instalaciones modernas con control de temperatura y humedad para preservar las propiedades de los granos.",
+    icon: Droplets,
+    title: "Conservación",
+    description: "Técnicas avanzadas de conservación para mantener la frescura y calidad de los granos durante el almacenamiento.",
     bgColor: "bg-tecnigrano-yellow",
     iconColor: "text-white"
   },
   {
-    icon: Globe,
-    title: "Exportación",
-    description: "Comercialización internacional con experiencia en más de 14 países, cumpliendo estándares internacionales.",
+    icon: Warehouse,
+    title: "Almacenaje",
+    description: "Instalaciones modernas con control de temperatura y humedad para preservar las propiedades de los granos.",
     bgColor: "bg-tecnigrano-blue",
+    iconColor: "text-white"
+  },
+  {
+    icon: Ship,
+    title: "Comercialización",
+    description: "Distribución nacional e internacional con experiencia en más de 14 países, cumpliendo estándares internacionales.",
+    bgColor: "bg-tecnigrano-red",
     iconColor: "text-white"
   }
 ];
@@ -48,7 +55,7 @@ export default function ServicesSection() {
           </div>
         </ScrollAnimation>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
           {services.map((service, index) => (
             <ScrollAnimation key={index} animationType="scale" delay={index * 100}>
               <div className="bg-white rounded-xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow">

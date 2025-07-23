@@ -111,6 +111,10 @@ Changelog:
 - June 17, 2025. Corrected footer grains to match actual company products (Garbanzo, Frijol Higuera, Frijol Reyna, Frijol Pinto)
 - June 17, 2025. Enhanced navigation with blue header links and improved visibility
 - June 17, 2025. Implemented SEO optimization with logo_seo.png for social media previews and search engines
+- January 23, 2025. Updated grain quality metric from 85% purity to 100% export quality
+- January 23, 2025. Revised services: Compra de Granos, Limpieza, Conservación, Almacenaje, Comercialización
+- January 23, 2025. Updated contact phones: Nacional +52 668 173 3672, Internacional +52 668 111 0024
+- January 23, 2025. Reorganized statistics: Comercialización 25K TON, Capacidad Criba 20K TON, Almacenamiento Total 18K TON with brand color coding
 
 # User Preferences
 

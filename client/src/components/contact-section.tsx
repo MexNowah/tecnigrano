@@ -36,8 +36,8 @@ const contactInfo = [
     icon: Phone,
     title: "Teléfonos",
     items: [
-      { text: "+52 668 111 0024", href: "tel:+526681110024", type: "tel" },
-      { text: "+52 (667) 890-1234", href: "tel:+526678901234", type: "tel" }
+      { text: "Nacional: +52 668 173 3672", href: "tel:+526681733672", type: "tel" },
+      { text: "Internacional: +52 668 111 0024", href: "tel:+526681110024", type: "tel" }
     ],
     bgColor: "bg-tecnigrano-red"
   },

@@ -30,7 +30,7 @@ const grainProducts = [
 ];
 
 const grainStats = [
-  { value: 85, label: "Pureza del Grano", suffix: "%" },
+  { value: 100, label: "Calidad Exportación", suffix: "%" },
   { value: 98, label: "Satisfacción del Cliente", suffix: "%" },
   { value: 14, label: "Países de Exportación", suffix: "+" },
   { value: 25000, label: "Toneladas Anuales", suffix: "" }
