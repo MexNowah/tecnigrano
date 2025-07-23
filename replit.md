@@ -115,6 +115,7 @@ Changelog:
 - January 23, 2025. Revised services: Compra de Granos, Limpieza, Conservación, Almacenaje, Comercialización
 - January 23, 2025. Updated contact phones: Nacional +52 668 173 3672, Internacional +52 668 111 0024
 - January 23, 2025. Reorganized statistics: Comercialización 25K TON, Capacidad Criba 20K TON, Almacenamiento Total 18K TON with brand color coding
+- January 23, 2025. Added new product "Mitades de Garbanzo" to grains section and footer
 
 # User Preferences
 

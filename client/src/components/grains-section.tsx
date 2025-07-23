@@ -10,6 +10,12 @@ const grainProducts = [
     features: ["Alto contenido proteico", "Excelente calibre", "Proceso de limpieza riguroso"]
   },
   {
+    name: "Mitades de Garbanzo",
+    image: "/images/products/garbanzo_mitades.jpg",
+    description: "Producto procesado ideal para la industria alimentaria",
+    features: ["Proceso especializado", "Cocción rápida", "Versatilidad industrial"]
+  },
+  {
     name: "Frijol Higuera",
     image: "/images/products/frijol_higera.jpg",
     description: "Variedad premium con características únicas",
@@ -96,7 +102,7 @@ export default function GrainsSection() {
         </ScrollAnimation>
 
         {/* Grain Products Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 mb-16">
           {grainProducts.map((grain, index) => (
             <ScrollAnimation key={index} animationType="fade-up" delay={index * 200}>
               <div className="bg-white rounded-2xl shadow-xl overflow-hidden group hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">

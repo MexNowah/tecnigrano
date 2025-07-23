@@ -2,7 +2,7 @@ import { Facebook, MessageCircle, MapPin, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
 
 const services = ["Compra de Granos", "Limpieza", "Conservación", "Almacenaje", "Comercialización"];
-const grains = ["Garbanzo", "Frijol Higuera", "Frijol Reyna", "Frijol Pinto"];
+const grains = ["Garbanzo", "Mitades de Garbanzo", "Frijol Higuera", "Frijol Reyna", "Frijol Pinto"];
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
