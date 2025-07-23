@@ -60,6 +60,7 @@ export default function AboutSection() {
                   <span className="bg-tecnigrano-blue text-white px-3 py-1 rounded-full text-sm">Calidad</span>
                   <span className="bg-tecnigrano-blue text-white px-3 py-1 rounded-full text-sm">Honestidad</span>
                   <span className="bg-tecnigrano-blue text-white px-3 py-1 rounded-full text-sm">Experiencia</span>
+                  <span className="bg-tecnigrano-blue text-white px-3 py-1 rounded-full text-sm">Justicia</span>
                 </div>
               </div>
             </div>
