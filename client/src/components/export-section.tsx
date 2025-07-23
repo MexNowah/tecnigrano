@@ -57,7 +57,7 @@ export default function ExportSection() {
           <ScrollAnimation animationType="fade-left">
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
+                src="/images/alcanze_internacional.jpg" 
                 alt="Mapa mundial de exportaciones" 
                 className="rounded-xl shadow-lg w-full" 
               />
