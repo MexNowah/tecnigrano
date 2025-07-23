@@ -11,7 +11,7 @@ const grainProducts = [
   },
   {
     name: "Mitades de Garbanzo",
-    image: "/images/products/garbanzo_mitades.jpg",
+    image: "/images/products/mitades_garbanzo.jpg",
     description: "Producto procesado ideal para la industria alimentaria",
     features: ["Proceso especializado", "Cocción rápida", "Versatilidad industrial"]
   },
