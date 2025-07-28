@@ -39,7 +39,7 @@ export default function Navigation() {
             <img 
               src="/images/logo-v.png" 
               alt="Tecnigrano Logo" 
-              className="h-12 w-auto"
+              className="h-16 w-auto"
             />
           </div>
           
