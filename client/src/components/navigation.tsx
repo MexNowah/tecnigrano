@@ -28,6 +28,7 @@ export default function Navigation() {
     { id: "granos", label: "Granos" },
     { id: "servicios", label: "Servicios" },
     { id: "exportacion", label: "Exportación" },
+    { id: "galeria", label: "Galería" },
     { id: "contacto", label: "Contacto" },
   ];
 
