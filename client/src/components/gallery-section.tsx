@@ -2,58 +2,137 @@ import { useState, useEffect } from "react";
 import { ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
 import { ScrollAnimation } from "@/hooks/use-scroll-animation";
 
-const galleryImages = [
-  {
-    src: "/images/swiper/swiper_1.jpg",
-    title: "Instalaciones Modernas",
-    category: "Instalaciones",
-    description: "Nuestras modernas instalaciones de procesamiento de granos"
+const galleryCategories = {
+  "Almacenaje": {
+    folder: "almacenaje",
+    titles: [
+      "Almacenamiento Seguro",
+      "Bodegas Modernas",
+      "Control de Temperatura",
+      "Gestión de Inventario",
+      "Sistemas de Conservación"
+    ],
+    descriptions: [
+      "Bodegas con control de temperatura y humedad",
+      "Instalaciones modernas para almacenamiento",
+      "Sistemas de control ambiental",
+      "Gestión eficiente del inventario",
+      "Tecnología de conservación avanzada"
+    ]
   },
-  {
-    src: "/images/swiper/swiper_2.jpg",
-    title: "Equipos Especializados",
-    category: "Equipos",
-    description: "Maquinaria de última generación para limpieza y clasificación"
+  "Equipos": {
+    folder: "equipos",
+    titles: [
+      "Equipos Especializados",
+      "Maquinaria Industrial",
+      "Sistemas de Limpieza",
+      "Tecnología Avanzada",
+      "Equipos de Clasificación"
+    ],
+    descriptions: [
+      "Maquinaria de última generación para limpieza",
+      "Equipos industriales de alta capacidad",
+      "Sistemas especializados de limpieza",
+      "Tecnología de punta para procesamiento",
+      "Equipos de clasificación automatizada"
+    ]
   },
-  {
-    src: "/images/swiper/swiper_3.jpg",
-    title: "Control de Calidad",
-    category: "Procesos",
-    description: "Rigurosos procesos de control de calidad en cada etapa"
+  "Instalaciones": {
+    folder: "instalaciones",
+    titles: [
+      "Instalaciones Modernas",
+      "Planta de Procesamiento",
+      "Áreas de Producción",
+      "Infraestructura",
+      "Espacios de Trabajo"
+    ],
+    descriptions: [
+      "Modernas instalaciones de procesamiento",
+      "Planta industrial de alta tecnología",
+      "Áreas de producción especializadas",
+      "Infraestructura de clase mundial",
+      "Espacios de trabajo optimizados"
+    ]
   },
-  {
-    src: "/images/swiper/swiper_4.jpg",
-    title: "Almacenamiento Seguro",
-    category: "Almacenaje",
-    description: "Bodegas con control de temperatura y humedad"
+  "Logística": {
+    folder: "logistica",
+    titles: [
+      "Exportación Global",
+      "Transporte Especializado",
+      "Distribución",
+      "Carga y Descarga",
+      "Logística Avanzada"
+    ],
+    descriptions: [
+      "Preparación para exportación internacional",
+      "Transporte especializado de granos",
+      "Sistemas de distribución eficientes",
+      "Procesos de carga optimizados",
+      "Gestión logística avanzada"
+    ]
   },
-  {
-    src: "/images/swiper/swiper_5.jpg",
-    title: "Exportación Global",
-    category: "Logística",
-    description: "Preparación para exportación a mercados internacionales"
+  "Procesos": {
+    folder: "procesos",
+    titles: [
+      "Control de Calidad",
+      "Procesamiento",
+      "Limpieza Especializada",
+      "Clasificación",
+      "Análisis de Laboratorio"
+    ],
+    descriptions: [
+      "Rigurosos procesos de control de calidad",
+      "Procesamiento especializado de granos",
+      "Procesos de limpieza avanzados",
+      "Clasificación por estándares internacionales",
+      "Análisis de laboratorio especializado"
+    ]
   },
-  {
-    src: "/images/products/garbanzo.jpg",
-    title: "Garbanzo Premium",
-    category: "Productos",
-    description: "Garbanzo de alta calidad para exportación"
-  },
-  {
-    src: "/images/products/mitades_garbanzo.jpg",
-    title: "Mitades de Garbanzo",
-    category: "Productos",
-    description: "Mitades de garbanzo procesadas con precisión"
-  },
-  {
-    src: "/images/products/frijol_higuera.jpg",
-    title: "Frijol Higuera",
-    category: "Productos",
-    description: "Frijol Higuera de calidad superior"
+  "Productos": {
+    folder: "productos",
+    titles: [
+      "Garbanzo Premium",
+      "Frijol de Calidad",
+      "Productos Procesados",
+      "Granos Seleccionados",
+      "Productos de Exportación"
+    ],
+    descriptions: [
+      "Garbanzo de alta calidad para exportación",
+      "Frijoles con estándares internacionales",
+      "Productos procesados con precisión",
+      "Granos cuidadosamente seleccionados",
+      "Productos listos para exportación"
+    ]
   }
-];
+};
 
-const categories = ["Todos", "Instalaciones", "Equipos", "Procesos", "Almacenaje", "Logística", "Productos"];
+// Generate gallery images from folder structure
+const generateGalleryImages = () => {
+  const images: Array<{
+    src: string;
+    title: string;
+    category: string;
+    description: string;
+  }> = [];
+
+  Object.entries(galleryCategories).forEach(([category, data]) => {
+    for (let i = 1; i <= 5; i++) {
+      images.push({
+        src: `/images/galery/${data.folder}/${i}.jpg`,
+        title: data.titles[i - 1],
+        category: category,
+        description: data.descriptions[i - 1]
+      });
+    }
+  });
+
+  return images;
+};
+
+const galleryImages = generateGalleryImages();
+
+const categories = ["Todos", "Almacenaje", "Equipos", "Instalaciones", "Logística", "Procesos", "Productos"];
 
 export default function GallerySection() {
   const [selectedCategory, setSelectedCategory] = useState("Todos");
