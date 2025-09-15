@@ -58,12 +58,12 @@ export default function ServicesSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
           {services.map((service, index) => (
             <ScrollAnimation key={index} animationType="scale" delay={index * 100}>
-              <div className="bg-white rounded-xl shadow-lg p-8 text-center hover:shadow-xl transition-shadow h-80 flex flex-col">
+              <div className="bg-white rounded-xl shadow-lg p-6 md:p-8 text-center hover:shadow-xl transition-shadow h-80 flex flex-col">
                 <div className={`${service.bgColor} w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6`}>
                   <service.icon className={`${service.iconColor}`} size={32} />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-800 mb-4">{service.title}</h3>
-                <p className="text-gray-600 leading-relaxed flex-grow">
+                <h3 className="text-lg md:text-xl font-semibold text-gray-800 mb-3 md:mb-4">{service.title}</h3>
+                <p className="text-sm md:text-base text-gray-600 leading-relaxed flex-grow overflow-hidden">
                   {service.description}
                 </p>
               </div>

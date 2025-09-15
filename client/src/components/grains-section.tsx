@@ -105,7 +105,7 @@ export default function GrainsSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 mb-16">
           {grainProducts.map((grain, index) => (
             <ScrollAnimation key={index} animationType="fade-up" delay={index * 200}>
-              <div className="bg-white rounded-2xl shadow-xl overflow-hidden group hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="bg-white rounded-2xl shadow-xl overflow-hidden group hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 h-96 flex flex-col">
                 <div className="relative overflow-hidden">
                   <img 
                     src={grain.image} 
@@ -115,11 +115,11 @@ export default function GrainsSection() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 </div>
                 
-                <div className="p-6">
+                <div className="p-6 flex flex-col flex-grow">
                   <h3 className="text-xl font-bold text-tecnigrano-blue mb-3">{grain.name}</h3>
-                  <p className="text-gray-600 mb-4 text-sm">{grain.description}</p>
+                  <p className="text-gray-600 mb-4 text-sm flex-grow">{grain.description}</p>
                   
-                  <div className="space-y-2">
+                  <div className="space-y-2 mt-auto">
                     {grain.features.map((feature, idx) => (
                       <div key={idx} className="flex items-center text-sm">
                         <Award className="text-tecnigrano-yellow mr-2 flex-shrink-0" size={16} />
