@@ -15,10 +15,6 @@ publicDir = "dist/public"
 localPort = 5000
 externalPort = 80
 
-[[ports]]
-localPort = 40811
-externalPort = 3000
-
 [workflows]
 runButton = "Project"
 

@@ -4,6 +4,7 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Home from "@/pages/home";
+import GalleryPage from "@/pages/gallery";
 import PrivacyPolicy from "@/pages/privacy-policy";
 import TermsConditions from "@/pages/terms-conditions";
 import NotFound from "@/pages/not-found";
@@ -12,6 +13,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/galeria" component={GalleryPage} />
       <Route path="/aviso-privacidad" component={PrivacyPolicy} />
       <Route path="/terminos-condiciones" component={TermsConditions} />
       <Route component={NotFound} />
